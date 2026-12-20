@@ -6,15 +6,15 @@
 
   <title>Do Minh Duc | KAIST</title>
 
-  <meta name="description" content="Do Minh Duc is a Master's student at KAIST School of Computing. His research focuses on machine learning, differential privacy, trustworthy AI, and multimodal evaluation.">
+  <meta name="description" content="Do Minh Duc is a Master's student at KAIST School of Computing. His research focuses on differential privacy, machine unlearning, mixture-of-experts, trustworthy AI, and multimodal evaluation.">
 
-  <meta name="keywords" content="Do Minh Duc, Duc Dm, Minh Duc Do, KAIST, AI researcher, machine learning, differential privacy, trustworthy AI, multimodal evaluation">
+  <meta name="keywords" content="Do Minh Duc, Duc Dm, Minh Duc Do, KAIST, AI researcher, machine learning, differential privacy, machine unlearning, mixture-of-experts, trustworthy AI, multimodal evaluation">
 
   <meta name="author" content="Do Minh Duc">
 
   <meta property="og:title" content="Do Minh Duc | KAIST">
   <meta property="og:site_name" content="Do Minh Duc">
-  <meta property="og:description" content="Do Minh Duc is a Master's student at KAIST School of Computing. His research focuses on machine learning, differential privacy, trustworthy AI, and multimodal evaluation.">
+  <meta property="og:description" content="Do Minh Duc is a Master's student at KAIST School of Computing. His research focuses on differential privacy, machine unlearning, mixture-of-experts, trustworthy AI, and multimodal evaluation.">
   <meta property="og:url" content="https://minhducdo050702.github.io/">
   <meta property="og:image" content="https://minhducdo050702.github.io/avt.jpg">
 
@@ -53,6 +53,8 @@
         "knowsAbout": [
           "Machine Learning",
           "Differential Privacy",
+          "Machine Unlearning",
+          "Mixture-of-Experts",
           "Trustworthy AI",
           "Multimodal Evaluation"
         ],
@@ -90,7 +92,7 @@
     }
 
     a {
-      color: var(--link);
+      color: var(--link-dark);
       text-decoration: none;
     }
 
@@ -210,11 +212,6 @@
       margin: 0 0 14px;
     }
 
-    .note {
-      color: red;
-      font-weight: 700;
-    }
-
     .news-list {
       padding-left: 22px;
       margin: 0;
@@ -226,11 +223,13 @@
 
     .paper {
       margin-bottom: 18px;
+      overflow-wrap: anywhere;
+      scroll-margin-top: 12px;
     }
 
     .paper-title {
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 600;
       margin-bottom: 2px;
     }
 
@@ -312,10 +311,10 @@
 
 <body>
   <header class="topbar">
-    <nav class="nav">
+    <nav class="nav" aria-label="Main navigation">
       <div class="nav-brand">Do Minh Duc</div>
       <a href="#publications">Publications</a>
-      <a href="CV.pdf" target="_blank">CV</a>
+      <a href="CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
   </header>
 
@@ -329,9 +328,9 @@
       <ul class="side-links">
         <li><span class="icon">📍</span><span>Korea / Vietnam</span></li>
         <li><span class="icon">✉️</span><a href="mailto:ducdm200158@kaist.ac.kr">Email</a></li>
-        <li><span class="icon">💻</span><a href="https://github.com/minhducdo050702" target="_blank">GitHub</a></li>
-        <li><span class="icon">🔗</span><a href="https://www.linkedin.com/in/duc-do-minh-9753b9373/" target="_blank">LinkedIn</a></li>
-        <li><span class="icon">🎓</span><a href="https://scholar.google.com/citations?user=O0Y90g0AAAAJ&hl=vi&oi=ao" target="_blank">Google Scholar</a></li>
+        <li><span class="icon">💻</span><a href="https://github.com/minhducdo050702" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><span class="icon">🔗</span><a href="https://www.linkedin.com/in/duc-do-minh-9753b9373/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><span class="icon">🎓</span><a href="https://scholar.google.com/citations?user=O0Y90g0AAAAJ&hl=vi&oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
       </ul>
     </aside>
 
@@ -341,10 +340,10 @@
       <section id="about">
         <h2>About</h2>
         <p>
-          Welcome to my homepage! My full name is Do Minh Duc. I am currently a Master's student in Computer Science at KAIST, where I conduct research in Artificial Intelligence and Machine Learning.
+          I am a Master's student in Computer Science at the KAIST School of Computing (GPA: 3.56/4.3), where I conduct research in artificial intelligence and machine learning.
         </p>
         <p>
-          Previously, I received my Bachelor's degree from Hanoi University of Science and Technology.
+          Previously, I received my Bachelor's degree in Computer Science from Hanoi University of Science and Technology (GPA: 3.71/4.00).
         </p>
         <p>
           Email: <a href="mailto:ducdm200158@kaist.ac.kr">ducdm200158@kaist.ac.kr</a>
@@ -354,100 +353,181 @@
       <section id="interests">
         <h2>Research Interests</h2>
         <p>
-          My research focuses on building reliable and efficient AI systems. I am especially interested in privacy-preserving machine learning, differential privacy for large language models, and evaluation of multimodal models.
+          My research focuses on building reliable, privacy-preserving, and efficient AI systems. My interests include differential privacy and private optimization, machine unlearning, Mixture-of-Experts (MoE), and trustworthy multimodal models.
         </p>
         <p>
-          I am actively interested in PhD opportunities and collaborations on impactful AI research.
+          I welcome PhD opportunities and research collaborations in these areas.
         </p>
-        <p class="note">(*) denotes equal contribution.</p>
       </section>
 
       <section id="news">
         <h2>Recent News</h2>
         <ul class="news-list">
-          <li><strong>[2026]</strong> One paper was accepted to ICML 2026.</li>
+          <li><strong>[Dec 2026]</strong> Two papers were accepted to ICLR 2027: my first-author paper <a href="#rexu">RExU</a> and <a href="#latent-token">Looking Below the Latent Token</a>.</li>
+          <li><strong>[2026]</strong> My first-author paper <a href="#fiber">FIBER</a> was published at ICML 2026.</li>
+          <li><strong>[2026]</strong> <a href="#vmmu">VMMU</a> was accepted to Findings of AACL-IJCNLP 2026, and <a href="#radbench">RADBench</a> was presented orally at IEEE IV 2026.</li>
           <li><strong>[2025]</strong> Started my Master's program at KAIST School of Computing.</li>
           <li><strong>[2024]</strong> Graduated from Hanoi University of Science and Technology.</li>
         </ul>
       </section>
 
-      <section id="preprints">
-        <h2>Selected Preprints</h2>
+      <section id="publications">
+        <h2>Peer-Reviewed Publications</h2>
 
-        <div class="paper">
+        <article class="paper" id="rexu">
           <div class="paper-title">
-            <a href="#">VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark</a>
+            <a href="https://openreview.net/pdf?id=5cE5OuOKoq" target="_blank" rel="noopener noreferrer">RExU: Recovery-Expert Unlearning for Mixture-of-Experts</a>
           </div>
-          <div class="paper-venue">Under review</div>
-          <div class="authors">
-            Vy Tuong Dang, An Vo, Emilio Villa-Cueva, Quang Tau, Duc Dm, Thamar Solorio, Daeyoung Kim*
+          <div class="paper-venue">ICLR 2027 — Accepted (First author)</div>
+          <div class="authors"><strong>Duc Dm</strong>, K. Le-Duc, S.-T. Ho, N. H. K. Do, A. P. Nguyen, et al.</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=5cE5OuOKoq" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
-        </div>
+        </article>
 
-        <div class="paper">
+        <article class="paper" id="latent-token">
           <div class="paper-title">
-            <a href="#">TB-AVA: Text as a Semantic Bridge for Audio-Visual Learning</a>
+            <a href="https://openreview.net/pdf?id=6HgWEsZVMH" target="_blank" rel="noopener noreferrer">Looking Below the Latent Token: Detail Retrieval via Correspondence Supervision for Virtual Try-On</a>
           </div>
-          <div class="paper-venue">Under review</div>
-          <div class="authors">
-            Seongah Kim, Dinh Phu Tran, Hyeontaek Hwang, Saad Wazir, Duc Dm, Daeyoung Kim*
+          <div class="paper-venue">ICLR 2027 — Accepted</div>
+          <div class="authors">Quyen Nguyen Duc, Cuong Tran Van, Dam Hoang Phuong, <strong>Duc Dm</strong>, Thao Do, Trung X. Pham, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=6HgWEsZVMH" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
-        </div>
+        </article>
+
+        <article class="paper" id="fiber">
+          <div class="paper-title">
+            <a href="https://proceedings.mlr.press/v306/dm26a.html" target="_blank" rel="noopener noreferrer">FIBER: A Differentially Private Optimizer with Filter-Aware Innovation Bias Correction</a>
+          </div>
+          <div class="paper-venue">ICML 2026 — Proceedings of Machine Learning Research (First author)</div>
+          <div class="authors"><strong>Duc Dm</strong>, Thao Do, Minh Son Hoang, Anh Le Duc Tran, Daeyoung Kim, Huy Nguyen</div>
+          <div class="paper-links">
+            <a href="https://proceedings.mlr.press/v306/dm26a.html" target="_blank" rel="noopener noreferrer">Proceedings</a>
+            <a href="https://openreview.net/pdf?id=uMdZHVXdOL" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
+
+        <article class="paper" id="vmmu">
+          <div class="paper-title">
+            <a href="https://arxiv.org/abs/2508.13680" target="_blank" rel="noopener noreferrer">VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark</a>
+          </div>
+          <div class="paper-venue">Findings of AACL-IJCNLP 2026 — Accepted</div>
+          <div class="authors">Vy Tuong Dang, An Vo, Emilio Villa-Cueva, Quang Tau, <strong>Duc Dm</strong>, Thamar Solorio, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2508.13680" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://vmmu-bench.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+            <a href="https://github.com/vytuongdang/VMMU" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="paper" id="radbench">
+          <div class="paper-title">
+            <a href="https://doi.org/10.1109/IV66570.2026.11623818" target="_blank" rel="noopener noreferrer">RADBench: Evaluating Foundation VLMs for Corner Case Description on a Comprehensive Dataset</a>
+          </div>
+          <div class="paper-venue">IEEE Intelligent Vehicles Symposium (IV) 2026 — Oral presentation</div>
+          <div class="authors">Gabriel Manalu, Khanh An Vo, <strong>Duc Dm</strong>, Quang Tau, Dinh Son Nguyen, Minh Son Hoang, Hyeontaek Hwang, Jaesung Lee, Hyojin Choi, Tuan Phong Tran, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://doi.org/10.1109/IV66570.2026.11623818" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
+
+        <article class="paper" id="quantamind">
+          <div class="paper-title">
+            <a href="https://doi.org/10.1007/978-981-92-2587-3_20" target="_blank" rel="noopener noreferrer">QuantaMind: A Robust and Efficient Framework for Quantum Machine Learning Applications</a>
+          </div>
+          <div class="paper-venue">SOICT 2025 — First author</div>
+          <div class="authors"><strong>Duc Do Minh</strong>, Anh Tran Le Duc, Dung Hoang Viet, Ngoc Tuyen Le, Tran Quang Duc</div>
+          <div class="paper-links">
+            <a href="https://doi.org/10.1007/978-981-92-2587-3_20" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
       </section>
 
-      <section id="publications">
-        <h2>Selected Publications</h2>
+      <section id="under-review">
+        <h2>Manuscripts Under Review</h2>
 
-        <div class="paper">
+        <article class="paper" id="raptor">
           <div class="paper-title">
-            <a href="https://openreview.net/pdf?id=uMdZHVXdOL" target="_blank">
-              FIBER: A Differentially Private Optimizer with Filter-Aware Innovation Bias Correction
-            </a>
+            <a href="https://arxiv.org/abs/2609.05770" target="_blank" rel="noopener noreferrer">RAPTOR: Role-Aware Private Training for Mixture-of-Experts</a>
           </div>
-          <div class="paper-venue">Proceedings of the ICML, 2026 (Regular)</div>
-          <div class="authors">
-            <strong>Duc Dm</strong>, Thao Do, Minh Son Hoang, Anh Le Duc Tran, Daeyoung Kim*, Huy Nguyen*
-          </div>
+          <div class="paper-venue">Under review — arXiv:2609.05770 (First author)</div>
+          <div class="authors"><strong>Duc Dm</strong>, K. Le-Duc, N. Do, M. S. Hoang, et al.</div>
           <div class="paper-links">
-            <a href="https://openreview.net/pdf?id=uMdZHVXdOL" target="_blank">paper</a>
+            <a href="https://arxiv.org/abs/2609.05770" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/leduckhai/RAPTOR" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
-        </div>
+        </article>
 
-        <div class="paper">
+        <article class="paper" id="visual-structure">
           <div class="paper-title">
-            <a href="#">
-              RADBench: Evaluating Foundation VLMs for Corner Case Description on a Comprehensive Dataset
-            </a>
+            <a href="https://openreview.net/pdf?id=a2OlXH7TYt" target="_blank" rel="noopener noreferrer">Visual Structure Preservation in Multimodal Large Language Models</a>
           </div>
-          <div class="paper-venue">2026 IEEE Intelligent Vehicles Symposium (IV) (Oral)</div>
-          <div class="authors">
-            Gabriel Manalu, Khanh An Vo, Duc Dm, Quang Tau, Dinh Son Nguyen, Minh Son Hoang, Hyeontaek Hwang, Jaesung Lee, Hyojin Choi, Tuan Phong Tran, Daeyoung Kim*
+          <div class="paper-venue">Under review</div>
+          <div class="authors">Tran Tuan Phong, Nguyen Dinh Son, <strong>Duc Dm</strong>, Quyen Nguyen Duc, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=a2OlXH7TYt" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
-        </div>
+        </article>
 
-        <div class="paper">
+        <article class="paper" id="flash">
           <div class="paper-title">
-            <a href="#">
-              QuantaMind: A Robust and Efficient Framework for Quantum Machine Learning Applications
-            </a>
+            <a href="https://openreview.net/pdf?id=3Xv1LORQyK" target="_blank" rel="noopener noreferrer">FLASH: Improving Downstream Experience Utilization in Visual Model-Based Reinforcement Learning through Task-Relevant Episodic Retrieval</a>
           </div>
-          <div class="paper-venue">SoICT, 2025</div>
-          <div class="authors">
-            <strong>Duc Dm</strong>, Anh Tran Le Duc, Dung Hoang Viet, Ngoc Tuyen Le, Tran Quang Duc*
+          <div class="paper-venue">Under review</div>
+          <div class="authors">Minjun Choe, Dinh Phu Tran, Hyeontaek Hwang, <strong>Duc Dm</strong>, Dohyeun Kim, Tolcha Yalew Kidane, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=3Xv1LORQyK" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
-        </div>
+        </article>
+
+        <article class="paper" id="grace">
+          <div class="paper-title">
+            <a href="https://openreview.net/pdf?id=3t3PeRVUOQ" target="_blank" rel="noopener noreferrer">GRACE: Grounded Answers and Calibrated Confidence for Audio-Visual Hallucination Mitigation</a>
+          </div>
+          <div class="paper-venue">CVPR 2027 submission — Under review</div>
+          <div class="authors">Seongah Kim, <strong>Duc Dm</strong>, Hyeontaek Hwang, Saad Wazir, Dinh Phu Tran, Gabriel Manalu, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=3t3PeRVUOQ" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
+
+        <article class="paper" id="beyond-passive-watching">
+          <div class="paper-title">
+            <a href="https://openreview.net/pdf?id=BFLajYavjn" target="_blank" rel="noopener noreferrer">Beyond Passive Watching: A Comprehensive Survey of Agentic Systems for Long-Form Video Understanding</a>
+          </div>
+          <div class="paper-venue">Under review</div>
+          <div class="authors">Dinh Phu Tran, Minh Son Hoang, Dam Hoang Phuong, Quyen Nguyen Duc, Jaesuk Lim, Thao Do, Hyeontaek Hwang, Tolcha Yalew Kidane, Nguyen Dinh Son, Seongah Kim, Jaesung Lee, Vy Tuong Dang, Cuong Tran Van, Jihoon Jeong, Seon Kwon Kim, Saad Wazir, Tran Tuan Phong, Gabriel Manalu, <strong>Duc Dm</strong>, Seungmin Yang, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://openreview.net/pdf?id=BFLajYavjn" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="preprints">
+        <h2>Preprints</h2>
+
+        <article class="paper" id="tb-ava">
+          <div class="paper-title">
+            <a href="https://arxiv.org/abs/2605.11572" target="_blank" rel="noopener noreferrer">TB-AVA: Text as a Semantic Bridge for Audio-Visual Parameter Efficient Finetuning</a>
+          </div>
+          <div class="paper-venue">Preprint — arXiv:2605.11572, 2026</div>
+          <div class="authors">Seongah Kim, Dinh Phu Tran, Hyeontaek Hwang, Saad Wazir, <strong>Duc Do Minh</strong>, Daeyoung Kim</div>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2605.11572" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </article>
       </section>
 
       <section id="cv">
         <h2>CV</h2>
-        <p>You can download my CV below.</p>
-        <a class="cv-button" href="CV.pdf" target="_blank">Download CV</a>
+        <a class="cv-button" href="CV.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
       </section>
     </main>
   </div>
 
   <footer>
-    © 2026 Do Minh Duc. Last updated: 2026.
+    © 2026 Do Minh Duc. Last updated: December 2026.
   </footer>
 </body>
 </html>
